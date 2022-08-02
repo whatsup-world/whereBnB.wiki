@@ -1,6 +1,6 @@
 # Features
 
-1.  Houses - full CRUD
+## 1.  Houses - full CRUD
 - users can create a new house
 - users can read all houses
 - users can update their own houses
