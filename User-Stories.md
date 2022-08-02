@@ -58,10 +58,10 @@ Acceptance Criteria:
     * So that I can share pictures and easy-to-access information to potential customers.
 
 Acceptance Criteria:
-* There should be a 'create a new house' button in the navbar that directs to ```user/houses/new``` form to create a new house.
+* There should be a 'create a new house' button in the navbar that directs to ```/houses/new``` form to create a new house.
 * The user can add in details about the house including: name, address, city, state, zip, price and description.
 * If the form is submitted with invalid data the form should re-render with error messages.
-* if the form is submitted correctly, the user should be redirected to the ```/houses/houseId``` page.
+* if the form is submitted correctly, the user should be redirected to the ```/houses/:houseId``` page.
 * The form should have a 'Cancel' button that redirects the user back to the previous page.
 
 ### Viewing Houses
@@ -105,3 +105,50 @@ Acceptance Criteria:
  * When user confirms the deletion, the house should be permanently removed from the application and the database.
  * Delete button of a house should only be accessible by the logged-in owner of the house.
 
+
+
+
+
+## Bookings
+### Creating a Booking
+* As a logged in user, I can create a new booking for a house
+    * So that I can confirm the house to live.
+
+Acceptance Criteria:
+* There should be a 'book this house' button on the house that directs to ```/bookings``` form to create a new booking.
+* The user can add the specific startdate and enddate about the booking.
+* If the form is submitted with invalid data the form should re-render with error messages.
+* if the form is submitted correctly, the user should be redirected to the ```/bookings/:bookingId``` page.
+* The form should have a 'Cancel' button that redirects the user back to the previous page.
+
+### Reading Bookings
+* As a logged in user, I can review my bookings
+    * So that I can confirm the house details and locations.
+
+Acceptance Criteria:
+* There should be a 'view my bookings' button on the navbar directs to ```/bookings/:bookingId``` page.
+* The form should have a 'Edit booking' button that redirects the user back to the previous page.
+
+### Updating a Booking
+* As a logged in user, I can edit my bookings
+    * When I'm on the ```/bookings/:bookingId``` page:
+        * I can click "Edit" to make permanent changes to my booking.
+        * So that I can update my booking's startdate and enddate.
+
+Acceptance Criteria:
+ * There should be a button that opens the edit form and says 'Edit booking'.
+ * Edit button should not be accessible by user that is not logged in nor by a user that is not the owner of the booking.
+ * Edit form should allow user to: remove a booking, update the startdate and enddate of the booking.
+ * There should be a "Cancel" button on the form that closes the edit form.
+ * There should be a "Save Changes" button on the form that permanently updates the booking.
+
+ ### Deleting a Booking
+ * As a logged in user, I can delete my bookings
+     * When I'm on the ```/bookings/:bookingId``` page:
+        * I can click "Delete" to delete my booking.
+
+Acceptance Criteria:
+ * There should be a button 'Delete booking'.
+ * Delete button should not be accessible by user that is not logged in nor by a user that is not the owner of the booking.
+ * There should be a "Cancel" button on the page that cancel the delete.
+ * There should be a "Confirm" button on the page that permanently delete the booking.
